@@ -1,0 +1,65 @@
+[
+  {
+    "id": "pas",
+    "title": "Project Allocation System (PAS)",
+    "description": "Web-based project allocation platform managing proposal submissions, supervisor assignments, project approvals, and milestone tracking.",
+    "technologies": ["ASP.NET Core MVC", "Microsoft SQL Server", "Bootstrap 5"],
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+    "github": "https://github.com/PathumHimesha/NSBM-PAS",
+    "liveDemo": "https://youtu.be/ewLwc5pYLDg"
+  },
+  {
+    "id": "note-sharing",
+    "title": "Student-to-Student Online Note Sharing System",
+    "description": "Academic resource-sharing platform supporting role-based access for students, lecturers, and administrators.",
+    "technologies": ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800",
+    "github": "https://github.com/PathumHimesha/Nnotes",
+    "liveDemo": ""
+  },
+  {
+    "id": "gogo-fitness",
+    "title": "Go Go Fitness Web Application",
+    "description": "Premium fitness center website featuring modern UI, animations, location tracking, and contact management.",
+    "technologies": ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800",
+    "github": "",
+    "liveDemo": "https://youtu.be/Uv87Aqkdhc0"
+  },
+  {
+    "id": "fitness-ai",
+    "title": "Role-Based Fitness Tracker AI App",
+    "description": "Mobile fitness application supporting trainer and client dashboards with appointment booking and authentication.",
+    "technologies": ["Flutter", "Firebase", "Cloud Firestore"],
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800",
+    "github": "https://github.com/nayanathara-wd/gym_app_f",
+    "liveDemo": "https://youtu.be/THgLvyOSwo0"
+  },
+  {
+    "id": "billmate",
+    "title": "BillMate SL",
+    "description": "Utility bill management application for tracking electricity and water payments efficiently.",
+    "technologies": ["Flutter", "Firebase"],
+    "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=800",
+    "github": "https://github.com/PathumHimesha/BillMate_SL",
+    "liveDemo": ""
+  },
+  {
+    "id": "smart-plant",
+    "title": "Smart Plant Monitoring & Irrigation",
+    "description": "IoT-based smart irrigation system with automated watering and real-time monitoring via the cloud.",
+    "technologies": ["ESP8266", "Embedded C++", "IoT Sensors", "Blynk IoT"],
+    "image": "/smart_plant_monitoring.png",
+    "github": "",
+    "liveDemo": ""
+  },
+  {
+    "id": "eduford",
+    "title": "Eduford University Web Portal",
+    "description": "A 5-page responsive university website built with HTML5, CSS3, and PHP. Features include a dynamic contact form with server-side validation, multi-page UI using CSS Flexbox and Media Queries, and a mobile-first design.",
+    "technologies": ["HTML5", "CSS3", "PHP", "Flexbox"],
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800",
+    "github": "",
+    "liveDemo": "https://youtu.be/7eCjhB9toDU"
+  }
+]
